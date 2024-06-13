@@ -10,10 +10,15 @@ Developed an efficient Exam Hall Booking System to streamline the reservation pr
 Team Roles:
 
 Project Manager: Manilka B.P.K.
+
 Requirement Analysts: Bandara R.M.S.C.A., Warusavitharana S.T.
+
 Designers: Jayasinghe P.A., Perera S.D.M.
+
 Senior Software Engineers: Swarnakumara L.Y.S.B.(tech lead), Jayawardhana D.D.V.M.
+
 Software Engineers: Senevirathne S.M.M.I., Sandupama M.V.D.G., Jeewanthi U.B.T.
+
 Quality Assurance: Lakshika K.R.S., Wickramarachchi V.D.
 
 GitHub: [Exam Hall Booking System](https://github.com/CydexCode/ExamHallBookingSystem)

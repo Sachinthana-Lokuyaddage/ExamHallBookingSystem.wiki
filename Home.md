@@ -15,7 +15,7 @@ Requirement Analysts: Bandara R.M.S.C.A., Warusavitharana S.T.
 
 Designers: Jayasinghe P.A., Perera S.D.M.
 
-Senior Software Engineers: Swarnakumara L.Y.S.B.(tech Lead), Jayawardhana D.D.V.M.
+Senior Software Engineers: Swarnakumara L.Y.S.B.(Tech Lead), Jayawardhana D.D.V.M.
 
 Software Engineers: Senevirathne S.M.M.I., Sandupama M.V.D.G., Jeewanthi U.B.T.
 
@@ -63,15 +63,23 @@ Outlook Mail Notifications and Calendar Updates
 ## Technology Stack:
 
  Languages: HTML, CSS, JavaScript, C#
+
  Tools: VS Code, Visual Studio, MS SQL Server Management Studio, Jira, Postman, GitHub, Figma, Adobe Photoshop, draw.io
+
  Frameworks: React.js, .NET Core Web API, Bootstrap
+
  Database:MySQL (Azure Server)
 
 ### Timeline:
 
 Planning and Requirement Gathering: Jan - Feb 2024
+
 Design Phase: Mar - Apr 2024
+
 Development Phase: May - Aug 2024
+
 Testing Phase: Sep - Oct 2024
+
 Deployment and Review: Nov - Dec 2024
+
 The system ensures efficient management of exam hall bookings, benefiting all stakeholders and driving operational efficiency.

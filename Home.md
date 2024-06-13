@@ -7,7 +7,7 @@ Duration: January 2024 - December 2024
 Description:
 Developed an efficient Exam Hall Booking System to streamline the reservation process for educational institutions, enhancing scheduling for faculty, staff, and administration.
 
-Team Roles:
+### Team Roles:
 
 Project Manager: Manilka B.P.K.
 
@@ -25,11 +25,11 @@ Quality Assurance: Lakshika K.R.S., Wickramarachchi V.D.
 
 ### Jira: [Project Management](https://univercitypoject.atlassian.net/jira/software/projects/KAN/boards/1)
 
-Vision: Simplify university exam scheduling with seamless Outlook calendar updates.
+### Vision: Simplify university exam scheduling with seamless Outlook calendar updates.
 
-Mission: Create user-friendly software for automated exam timetable syncing with Outlook.
+### Mission: Create user-friendly software for automated exam timetable syncing with Outlook.
 
-Stakeholders:
+### Stakeholders:
 
 Lecturers
 Academic Staff
@@ -37,7 +37,8 @@ Administration
 Mechanical Department HOD
 Students
 Developers
-Key Features:
+
+### Key Features:
 
 User Accounts and Authentication
 User Profile Management
@@ -49,11 +50,12 @@ Access Control and Permissions
 Outlook Mail Notifications and Calendar Updates
 Technology Stack:
 
-Languages: HTML, CSS, JavaScript, C#
-Tools: VS Code, Visual Studio, MS SQL Server Management Studio, Jira, Postman, GitHub, Figma, Adobe Photoshop, draw.io
-Frameworks: React.js, .NET Core Web API, Bootstrap
-Database: SQL, MySQL
-Timeline:
+## Languages: HTML, CSS, JavaScript, C#
+## Tools: VS Code, Visual Studio, MS SQL Server Management Studio, Jira, Postman, GitHub, Figma, Adobe Photoshop, draw.io
+## Frameworks: React.js, .NET Core Web API, Bootstrap
+## Database: MySQL (Azure Server)
+
+### Timeline:
 
 Planning and Requirement Gathering: Jan - Feb 2024
 Design Phase: Mar - Apr 2024

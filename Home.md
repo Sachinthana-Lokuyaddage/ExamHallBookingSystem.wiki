@@ -62,14 +62,10 @@ Outlook Mail Notifications and Calendar Updates
 
 ## Technology Stack:
 
-## Languages: 
-HTML, CSS, JavaScript, C#
-## Tools: 
-VS Code, Visual Studio, MS SQL Server Management Studio, Jira, Postman, GitHub, Figma, Adobe Photoshop, draw.io
-## Frameworks: 
-React.js, .NET Core Web API, Bootstrap
-## Database:
- MySQL (Azure Server)
+ Languages: HTML, CSS, JavaScript, C#
+ Tools: VS Code, Visual Studio, MS SQL Server Management Studio, Jira, Postman, GitHub, Figma, Adobe Photoshop, draw.io
+ Frameworks: React.js, .NET Core Web API, Bootstrap
+ Database:MySQL (Azure Server)
 
 ### Timeline:
 

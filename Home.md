@@ -35,29 +35,22 @@ Create user-friendly software for automated exam timetable syncing with Outlook.
 
 ### Stakeholders:
 
-Lecturers
-Academic Staff
-Administration
-Mechanical Department HOD
-Students
+Lecturers,
+Academic Staff,
+Administration,
+Mechanical Department HOD,
+Students,
 Developers
 
 ### Key Features:
 
-User Accounts and Authentication
-
-User Profile Management
-
-Exam Hall Management
-
-Administrative User Management
-
-Activity Logging
-
-Session Management
-
-Access Control and Permissions
-
+User Accounts and Authentication,
+User Profile Management,
+Exam Hall Management,
+Administrative User Management,
+Activity Logging,
+Session Management,
+Access Control and Permissions,
 Outlook Mail Notifications and Calendar Updates
 
 ## Technology Stack:

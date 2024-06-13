@@ -1,4 +1,4 @@
-Welcome to the ExamHallBookingSystem wiki!
+Welcome to the  University Exam Hall Booking System wiki!
 
 Group Name: KeyCode Solutions
 
@@ -12,7 +12,7 @@ Team Roles:
 Project Manager: Manilka B.P.K.
 Requirement Analysts: Bandara R.M.S.C.A., Warusavitharana S.T.
 Designers: Jayasinghe P.A., Perera S.D.M.
-Senior Software Engineers: Swarnakumara L.Y.S.B., Jayawardhana D.D.V.M.
+Senior Software Engineers: Swarnakumara L.Y.S.B.(tech lead), Jayawardhana D.D.V.M.
 Software Engineers: Senevirathne S.M.M.I., Sandupama M.V.D.G., Jeewanthi U.B.T.
 Quality Assurance: Lakshika K.R.S., Wickramarachchi V.D.
 

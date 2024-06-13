@@ -21,13 +21,17 @@ Software Engineers: Senevirathne S.M.M.I., Sandupama M.V.D.G., Jeewanthi U.B.T.
 
 Quality Assurance: Lakshika K.R.S., Wickramarachchi V.D.
 
-### GitHub: [Exam Hall Booking System](https://github.com/CydexCode/ExamHallBookingSystem)
+### GitHub: 
+[Exam Hall Booking System](https://github.com/CydexCode/ExamHallBookingSystem)
 
-### Jira: [Project Management](https://univercitypoject.atlassian.net/jira/software/projects/KAN/boards/1)
+### Jira: 
+[Project Management](https://univercitypoject.atlassian.net/jira/software/projects/KAN/boards/1)
 
-### Vision: Simplify university exam scheduling with seamless Outlook calendar updates.
+### Vision: 
+Simplify university exam scheduling with seamless Outlook calendar updates.
 
-### Mission: Create user-friendly software for automated exam timetable syncing with Outlook.
+### Mission: 
+Create user-friendly software for automated exam timetable syncing with Outlook.
 
 ### Stakeholders:
 
@@ -41,19 +45,31 @@ Developers
 ### Key Features:
 
 User Accounts and Authentication
-User Profile Management
-Exam Hall Management
-Administrative User Management
-Activity Logging
-Session Management
-Access Control and Permissions
-Outlook Mail Notifications and Calendar Updates
-Technology Stack:
 
-## Languages: HTML, CSS, JavaScript, C#
-## Tools: VS Code, Visual Studio, MS SQL Server Management Studio, Jira, Postman, GitHub, Figma, Adobe Photoshop, draw.io
-## Frameworks: React.js, .NET Core Web API, Bootstrap
-## Database: MySQL (Azure Server)
+User Profile Management
+
+Exam Hall Management
+
+Administrative User Management
+
+Activity Logging
+
+Session Management
+
+Access Control and Permissions
+
+Outlook Mail Notifications and Calendar Updates
+
+## Technology Stack:
+
+## Languages: 
+HTML, CSS, JavaScript, C#
+## Tools: 
+VS Code, Visual Studio, MS SQL Server Management Studio, Jira, Postman, GitHub, Figma, Adobe Photoshop, draw.io
+## Frameworks: 
+React.js, .NET Core Web API, Bootstrap
+## Database:
+ MySQL (Azure Server)
 
 ### Timeline:
 

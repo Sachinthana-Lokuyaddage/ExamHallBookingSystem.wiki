@@ -81,9 +81,8 @@ Here, when you click the "Request" button, from the admin page, AR admins can se
 
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/81efeabe-1743-419b-8634-10b2f8552658)
 
-	When you come to any user page, you will see a side panel filter section.
-
-       From here, you can filter the entire data using each filter section. For example, you can view:
+When you come to any user page, you will see a side panel filter section.
+From here, you can filter the entire data using each filter section. For example, you can view:
 
 •	All booking requests
 

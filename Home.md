@@ -7,19 +7,6 @@ Duration: January 2024 - December 2024
 Description:
 Developed an efficient Exam Hall Booking System to streamline the reservation process for educational institutions, enhancing scheduling for faculty, staff, and administration.
 
-### Team Roles:
-
-Project Manager: Manilka B.P.K.
-
-Requirement Analysts: Bandara R.M.S.C.A., Warusavitharana S.T.
-
-Designers: Jayasinghe P.A., Perera S.D.M.
-
-Senior Software Engineers: Swarnakumara L.Y.S.B.(Tech Lead), Jayawardhana D.D.V.M.
-
-Software Engineers: Senevirathne S.M.M.I., Sandupama M.V.D.G., Jeewanthi U.B.T.
-
-Quality Assurance: Lakshika K.R.S., Wickramarachchi V.D.
 
 ### GitHub: 
 [Exam Hall Booking System](https://github.com/CydexCode/ExamHallBookingSystem)

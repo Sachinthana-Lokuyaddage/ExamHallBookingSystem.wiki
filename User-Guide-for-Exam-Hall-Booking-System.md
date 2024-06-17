@@ -8,19 +8,29 @@ Welcome to the Exam Hall Booking System User Guide! This comprehensive resource 
 Dive in and follow the guidelines to make the most out of our Exam Hall Booking System. Enjoy the simplicity and efficiency!
 
 ## II. Home page features.
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/462fae54-9a64-4173-b10d-d4877b0e4cfa)
 From this home page navbar section, you can navigate directly to both **User** and **Admin** pages, and you can also view booking details within the **Calendar**.
+
 Here is the calendar. **Green** indicates **drawing hall bookings**, and **light blue** indicates **computer department hall bookings**
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/04f6d730-c39a-427b-b40a-e0e94d405b3b)
+
 First of all, you need to log in to your account. If you can't log in, you need to create an account.
 
 ## III. Login 
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/ec00320b-92d5-4b11-b7c7-33c466011877)
+
 Here, you need to enter the correct email and password that you provided earlier.
 If not, the system will display an alert.
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/76a1e47f-c875-46de-8b4a-11e28652d8ef)
+
 ## IV.	Create Account
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/b75e54bb-cb4f-45a6-b83a-1a641bd35cac)
+
 From here, you need to add the correct details. We’ve implemented form validations to ensure user input is accurate and correctly formatted before submission. 
 
 Common checks include:
@@ -47,6 +57,7 @@ Checks that the password meets the following criteria:
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/c9201899-dfb3-4ecd-86fa-0419c87c0b9b)
 
 If not, the system will reject navigation to the relevant page and display an alert.
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/4ef89537-2f35-4157-9f2c-cc8703dca4b3)
 
 ## V.	User Page
@@ -56,12 +67,14 @@ Next, you need to select the type of exam hall you're going to book.
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/5f0d33dc-55bc-4d98-afd5-1f2120398b5b)
 
 If you select the **Computer Department Exam Hall**, it will display as shown below:
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/b329c297-a7fb-46d9-9411-dda3addb7a8e)
 
 Here, the user means the lecturers. They can book the **midterm exams** and related assignments and quizzes only.
 And the **administration staff** can book only **end exams**.
 
 If you need to add bookings for mid-exam, assignment, or quiz, it will be shown as below:
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/3ec5a2aa-a5c5-40f3-8c4f-a916fca556c9)
 
 After filling out the booking form, click "Send Request." The administrator (AR admin), after looking at the request, will send a confirmation email to the relevant lecturer who made the booking.
@@ -69,11 +82,14 @@ After filling out the booking form, click "Send Request." The administrator (AR 
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/49e1eb64-e000-4e8c-8c81-fff0cf48617f)
 
 When you click the button for End Exam Booking, the **administration staf**f will need to login to their provided account, as shown below:
+
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/a279e02a-207d-4325-a15d-2ba3339e1f30)
 
 Then staff can book the exam hall for End Semester exams.
 
-![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/d97fda2c-340f-4d5d-b758-6ff95cea76d9)
+![WhatsApp Image 2024-06-17 at 10 45 15](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/312dee42-d5b9-4709-b9c9-b085365d887e)
+
+![WhatsApp Image 2024-06-17 at 10 53 49](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/81a57ea1-c8b7-428f-9c5e-99aec7a03d55)
 
 Here, when you click the "Request" button, from the admin page, AR admins can see their request. They will then verify the availability of the day for the booking and send a confirmation email accordingly.
 
@@ -82,6 +98,7 @@ Here, when you click the "Request" button, from the admin page, AR admins can se
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/81efeabe-1743-419b-8634-10b2f8552658)
 
 When you come to any user page, you will see a side panel filter section.
+
 From here, you can filter the entire data using each filter section. For example, you can view:
 
 •	All booking requests
@@ -130,6 +147,7 @@ To login as a admin staff you can’t provide any personal email. You’ll have 
 After the login as an AR Staff you will be able to see the following interface for Computer Department Exam hall booking.
 
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/57eb2a97-01d2-4900-a34e-9603ce13d078)
+
 From here, you can filter the entire data using each filter section. For example, you can view:
 
 

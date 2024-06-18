@@ -13,13 +13,13 @@ Test Cases:
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/d4ad9fc9-973e-4d21-a050-3d1a90dfea9a)
 
 
-Admin Login System:
+## Admin Login System:
 Test Cases
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/13c610f9-6106-4e19-98a9-10a535b8a51d)
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/2ebfbae3-ba90-459a-9629-7c4c4858d0a0)
 
 
-Reservation System:
+## Reservation System:
 Test Cases
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/11ff2332-1314-4442-89ce-7b231eef246a)
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/884ab820-0729-46a3-841e-800f12f5cd69)
@@ -29,7 +29,7 @@ Test Cases
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/cce0bcd0-de6c-4bdc-8a9d-126eb3347a24)
 
 
-Admin System:
+## Admin System:
 Test Cases:
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/4f98a179-e49c-415e-ad0b-3e6cb40e9a42)
 ![image](https://github.com/CydexCode/ExamHallBookingSystem/assets/112784979/293e6ef0-1f2d-409c-bd7d-1d364c89cb2c)

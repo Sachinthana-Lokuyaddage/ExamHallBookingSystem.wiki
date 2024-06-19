@@ -11,6 +11,8 @@ Developed an efficient Exam Hall Booking System to streamline the reservation pr
 
 [ER , Use Case , Activity, Sequence Diagrams](https://github.com/CydexCode/ExamHallBookingSystem/wiki/ER-,-Use-Case-,-Activity,-Sequence-Diagrams)
 
+[Project Architecture](https://github.com/CydexCode/ExamHallBookingSystem/wiki/Project-Architecture)
+
 [Postman API Testing](https://github.com/CydexCode/ExamHallBookingSystem/wiki/Postman-API-Testing)
 
 [Test cases](https://github.com/CydexCode/ExamHallBookingSystem/wiki/Test-Case)

@@ -7,6 +7,8 @@ Duration: January 2024 - December 2024
 Description:
 Developed an efficient Exam Hall Booking System to streamline the reservation process for educational institutions, enhancing scheduling for faculty, staff, and administration.
 
+[Requirement Analysis](https://github.com/CydexCode/ExamHallBookingSystem/wiki/Requirement-Analysis)
+
 [step by step User Guide for Exam Hall Booking System](https://github.com/CydexCode/ExamHallBookingSystem/wiki/User-Guide-for-Exam-Hall-Booking-System)
 
 [Test cases](https://github.com/CydexCode/ExamHallBookingSystem/wiki/Test-Case)

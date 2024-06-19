@@ -9,7 +9,7 @@ Developed an efficient Exam Hall Booking System to streamline the reservation pr
 
 [Requirement Analysis](https://github.com/CydexCode/ExamHallBookingSystem/wiki/Requirement-Analysis)
 
-[Requirement Analysis](https://github.com/CydexCode/ExamHallBookingSystem/wiki/ER-,-Use-Case-,-Activity,-Sequence-Diagrams)
+[ER , Use Case , Activity, Sequence Diagrams](https://github.com/CydexCode/ExamHallBookingSystem/wiki/ER-,-Use-Case-,-Activity,-Sequence-Diagrams)
 
 [Test cases](https://github.com/CydexCode/ExamHallBookingSystem/wiki/Test-Case)
 
